@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Special Gift for You</title>
+    <link rel="STYLE.CSS" href="STYLE.CSS">
+</head>
+<body>
+    <div class="container">
+        <h1>Hey [MUSTAQIM], </h1>
+        <p>I've been thinking about you a lot this year. You've been the absolute best person in my life—supportive, kind, and always making me smile. I made this little site just for you.</p>
+        <p>Do you want to see your gift?</p>
+        <button onclick="chooseYes()">YES</button>
+        <button onclick="chooseNo()">NO</button>
+        <div id="response" style="display: none;"></div>
+    </div>
+    <script>
+        function chooseYes() {
+            window.location.href = 'page2.html';
+        }
+        function chooseNo() {
+            document.getElementById('response').innerHTML = '<p>YOU HAVE MISSED A LOT! But hey, change your mind? <button onclick="chooseYes()">YES</button></p>';
+            document.getElementById('response').style.display = 'block';
+        }
+    </script>
+</body>
+</html>

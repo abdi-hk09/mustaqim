@@ -1,0 +1,156 @@
+/* Updated styles.css - More stylish, lovely, and full of hearts! */
+/* I added gradients, heart emojis, softer colors, animations, and more decorative elements to make it feel warm and romantic. */
+
+body {
+    font-family: 'Georgia', serif; /* A more elegant font for a lovely feel */
+    background: linear-gradient(135deg, #ffe6f2 0%, #f0f8ff 100%); /* Soft pink-to-blue gradient background */
+    color: #333;
+    text-align: center;
+    padding: 20px;
+    position: relative;
+    overflow-x: hidden; /* Prevents horizontal scroll */
+}
+
+/* Add floating heart emojis as background elements for extra loveliness */
+body::before {
+    content: "❤️ 💖 💕";
+    position: absolute;
+    top: 10%;
+    left: 10%;
+    font-size: 2em;
+    opacity: 0.1;
+    pointer-events: none;
+    animation: float 6s ease-in-out infinite;
+}
+
+body::after {
+    content: "💖 ❤️ 💕";
+    position: absolute;
+    bottom: 10%;
+    right: 10%;
+    font-size: 2em;
+    opacity: 0.1;
+    pointer-events: none;
+    animation: float 8s ease-in-out infinite reverse;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-20px); }
+}
+
+.container {
+    max-width: 650px;
+    margin: 0 auto;
+    padding: 30px;
+    background: linear-gradient(145deg, #ffffff 0%, #fefefe 100%); /* Subtle white gradient */
+    border: 3px solid #ffb6c1; /* Light pink border */
+    border-radius: 20px; /* More rounded for softness */
+    box-shadow: 0 10px 30px rgba(255, 182, 193, 0.3); /* Pinkish shadow for depth */
+    position: relative;
+    overflow: hidden;
+}
+
+/* Add a heart pattern inside the container */
+.container::before {
+    content: "💕";
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    font-size: 1.5em;
+    opacity: 0.2;
+}
+
+h1 {
+    color: #ff1493; /* Deeper pink for romance */
+    font-size: 2.5em;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(255, 20, 147, 0.3); /* Soft shadow */
+    position: relative;
+}
+
+/* Add heart emojis to headings */
+h1::after {
+    content: " 💖";
+    font-size: 0.8em;
+}
+
+p {
+    font-size: 1.2em;
+    line-height: 1.6;
+    margin: 15px 0;
+}
+
+button {
+    background: linear-gradient(45deg, #ff69b4, #ffb6c1); /* Pink gradient */
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    margin: 15px;
+    cursor: pointer;
+    border-radius: 25px; /* Very rounded */
+    font-size: 18px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    box-shadow: 0 5px 15px rgba(255, 105, 180, 0.4);
+    transition: all 0.3s ease; /* Smooth hover effect */
+    position: relative;
+}
+
+/* Add heart emoji to buttons on hover */
+button::before {
+    content: "❤️ ";
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+button:hover {
+    background: linear-gradient(45deg, #ffb6c1, #ff69b4); /* Reverse gradient on hover */
+    transform: translateY(-3px); /* Lift effect */
+    box-shadow: 0 8px 20px rgba(255, 105, 180, 0.6);
+}
+
+button:hover::before {
+    opacity: 1;
+}
+
+a {
+    color: #ff1493; /* Pink links */
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1em;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: #ffb6c1;
+    text-decoration: underline;
+}
+
+/* Add a lovely footer-like touch to the container */
+.container::after {
+    content: "Made with ❤️ for you!";
+    position: absolute;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 0.9em;
+    color: #ffb6c1;
+    opacity: 0.7;
+}
+
+/* Responsive tweaks for mobile */
+@media (max-width: 600px) {
+    .container {
+        padding: 20px;
+        margin: 10px;
+    }
+    h1 {
+        font-size: 2em;
+    }
+    button {
+        padding: 12px 25px;
+        font-size: 16px;
+    }
+}
